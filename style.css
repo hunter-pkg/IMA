@@ -19,7 +19,7 @@ h1{font-size:clamp(2.2rem,6vw,3.7rem);line-height:1.08;letter-spacing:-.035em;ma
 .cta-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-bottom:14px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:700;font-size:.95rem;transition:transform .18s ease}
 .btn:hover{transform:translateY(-2px);text-decoration:none}
-.btn-primary{background:linear-gradient(135deg,#22c55e,#16a34a);color:#05120a;box-shadow:0 10px 30px rgba(255,59,107,.32)}
+.btn-primary{background:linear-gradient(135deg,#ff3b6b,#e11d48);color:#05120a;box-shadow:0 10px 30px rgba(255,59,107,.32)}
 .btn-purple{background:linear-gradient(135deg,#8b5cf6,#7c3aed);color:#fff;box-shadow:0 10px 28px rgba(139,92,246,.28)}
 .btn-glass{background:var(--sfs);border:1px solid var(--bd);color:var(--tx)}
 .alt-links{font-size:.88rem;color:var(--mt);display:flex;flex-wrap:wrap;justify-content:center;gap:10px 16px;margin-top:10px}.alt-links a{color:#cbd5e1}
@@ -71,3 +71,5 @@ footer{border-top:1px solid var(--bd);margin-top:54px;padding:28px 20px 44px;tex
 @media(max-width:560px){.bento,.steps{grid-template-columns:1fr}.hero{padding-top:42px}.btn{width:100%}}
 @media(max-width:600px){main{padding:0 14px 68px}table{table-layout:fixed;width:100%;font-size:.76rem;line-height:1.35}th,td{padding:9px 4px;overflow-wrap:break-word;word-break:normal}th{font-size:.62rem;letter-spacing:0}.badge-yes{padding:3px 6px;font-size:.68rem;line-height:1.25;border-radius:10px;text-align:center}#compare th:nth-child(1){width:35%}#compare th:nth-child(2){width:19%}#compare th:nth-child(3){width:22%}#compare th:nth-child(4){width:24%}#car-table th,#car-table td{padding:9px 6px}#car-table th:nth-child(1){width:32%}#car-table th:nth-child(2){width:39%}#car-table th:nth-child(3){width:29%}}
 .badge-aa{display:inline-block;padding:3px 10px;border-radius:999px;background:rgba(56,189,248,.14);color:#7dd3fc;font-weight:700;font-size:.82rem}.car-meta{font-size:.86rem;color:var(--mt);margin:0 0 10px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}.car-more-wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:14px}.car-empty{text-align:center;color:var(--mt);padding:20px 14px!important}@media(max-width:600px){.badge-aa{padding:3px 6px;font-size:.68rem;line-height:1.25;border-radius:10px;text-align:center}}
+
+.btn-primary{background:linear-gradient(90deg,#9b2fff,#ff3b6b,#ff8c1a)!important;color:#fff!important;box-shadow:0 8px 24px rgba(255,59,107,.35)!important}
