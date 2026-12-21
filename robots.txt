@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hunter-pkg.github.io/IMA/sitemap.xml
