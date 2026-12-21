@@ -89,8 +89,8 @@ footer{border-top:1px solid var(--bd);margin-top:54px;padding:28px 20px 44px;tex
   min-width: 0 !important;
   box-sizing: border-box !important;
   margin: 0 auto 1.4rem auto !important;
-  padding: 0.55rem 0.7rem !important;
-  font-size: clamp(0.60rem, 2.8vw, 0.84rem) !important;
+  padding: 0.6rem 0.55rem !important;
+  font-size: clamp(0.72rem, 3.35vw, 0.92rem) !important;
   font-weight: 500 !important;
   line-height: 1.2 !important;
   white-space: nowrap !important;
@@ -106,7 +106,7 @@ footer{border-top:1px solid var(--bd);margin-top:54px;padding:28px 20px 44px;tex
   border: none !important;
   background: transparent !important;
   color: #ffd6e0 !important;
-  font-size: clamp(0.60rem, 2.8vw, 0.84rem) !important;
+  font-size: clamp(0.72rem, 3.35vw, 0.92rem) !important;
   font-weight: 500 !important;
   line-height: 1.2 !important;
   white-space: nowrap !important;
