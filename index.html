@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>IMA | Ad Free Spotify &amp; Android Auto Music Player</title>
-  <meta name="description" content="Download IMA from GitHub. Open source, 100% ad free Spotify and YouTube Music player built for Android Auto with full Gemini voice control, live play queue, and instant steering wheel skips.">
+  <title>IMA | Ad Free Spotify &amp; Android &amp; Android Auto music player</title>
+  <meta name="description" content="Download IMA from GitHub. Open source, 100% ad free Spotify and YouTube Music player built for Android &amp; Android Auto with full Gemini voice control, live play queue, and instant steering wheel skips.">
   <link rel="canonical" href="https://hunter-pkg.github.io/IMA/">
   <meta name="theme-color" content="#07090d">
-  <meta property="og:title" content="IMA | Built for Android Auto">
+  <meta property="og:title" content="IMA | built for Android &amp; Android Auto">
   <meta property="og:description" content="Open source, ad free Spotify and YouTube Music player for Android and Android Auto with full Gemini voice support.">
   <meta property="og:image" content="https://hunter-pkg.github.io/IMA/screenshots/aa_now_playing.jpg">
   <meta property="og:url" content="https://hunter-pkg.github.io/IMA/">
@@ -54,9 +54,9 @@
   </header>
   <main>
     <section class="hero">
-      <div class="pill"><span class="pill-live"></span><span id="hero-badge">Open Source &middot; Built for Android Auto &amp; Gemini</span></div>
-      <h1>Ad free music <span class="grad">built for your car.</span></h1>
-      <p class="hero-sub">IMA is an open source Spotify and YouTube Music player tuned for smooth Android Auto driving, full Gemini voice commands, instant skips, and zero clutter.</p>
+      <div class="pill"><span class="pill-live"></span><span id="hero-badge">Open Source &middot; Built for Android, Android Auto &amp; Gemini</span></div>
+      <h1>Ad free music <span class="grad">for Android &amp; your car.</span></h1>
+      <p class="hero-sub">IMA is an open source Spotify and YouTube Music player built for everyday Android phones and smooth Android Auto driving, full Gemini voice commands, instant skips, and zero clutter.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://github.com/hunter-pkg/Revera-AA/releases/latest/download/IMA-ARMv8.apk">Download for Almost All Phones (ARMv8)</a>
         <a class="btn btn-purple" href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22app.revera.aa%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fhunter-pkg%2FRevera-AA%22%2C%22author%22%3A%22hunter-pkg%22%2C%22name%22%3A%22IMA%22%7D">Get it on Obtainium</a>
@@ -268,7 +268,7 @@
       const lat=rs.find(r=>!r.draft&&!r.prerelease)||rs[0],ver=lat.tag_name||'Latest';
       let dl=0;rs.forEach(rel=>(rel.assets||[]).forEach(a=>dl+=(a.download_count||0)));
       document.getElementById('stat-ver').textContent=ver;
-      document.getElementById('hero-badge').textContent=ver+' Live \u2022 Built for Android Auto & Gemini';
+      document.getElementById('hero-badge').textContent=ver+' Live \u2022 Built for Android, Android Auto & Gemini';
       if(dl>0)document.getElementById('stat-dl').textContent=dl.toLocaleString()+'+';
     }).catch(()=>{});
   </script>
