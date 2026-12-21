@@ -77,7 +77,7 @@ footer{border-top:1px solid var(--bd);margin-top:54px;padding:28px 20px 44px;tex
 /* IMA mobile UI polish */
 .badge, .hero-badge, #hero-badge {
   color: #ffd6e0 !important;
-  white-space: nowrap;
+  white-space: normal; text-align: center; line-height: 1.35;
   font-size: 0.82rem !important;
   padding: 0.45rem 0.95rem !important;
   display: inline-flex !important;
