@@ -77,20 +77,22 @@ footer{border-top:1px solid var(--bd);margin-top:54px;padding:28px 20px 44px;tex
 /* IMA mobile UI polish */
 .badge, .hero-badge {
   color: #ffd6e0 !important;
-  display: inline-flex !important;
+  display: flex !important;
   align-items: center !important;
   justify-content: center !important;
-  gap: 0.45rem !important;
+  gap: 0.4rem !important;
   width: 100% !important;
   max-width: 100% !important;
+  min-width: 0 !important;
   margin-left: auto !important;
   margin-right: auto !important;
   box-sizing: border-box !important;
-  padding: 0.5rem 0.75rem !important;
-  font-size: clamp(0.68rem, 2.95vw, 0.88rem) !important;
+  padding: 0.48rem 0.6rem !important;
+  font-size: clamp(0.62rem, 2.65vw, 0.88rem) !important;
   line-height: 1.2 !important;
   white-space: nowrap !important;
   border-radius: 999px !important;
+  overflow: hidden !important;
 }
 #hero-badge {
   padding: 0 !important;
@@ -101,12 +103,16 @@ footer{border-top:1px solid var(--bd);margin-top:54px;padding:28px 20px 44px;tex
   font-size: inherit !important;
   line-height: inherit !important;
   white-space: nowrap !important;
+  min-width: 0 !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
 }
 .badge .dot, .hero-badge .dot {
   flex-shrink: 0 !important;
 }
 @media (min-width: 640px) {
   .badge, .hero-badge {
+    display: inline-flex !important;
     width: fit-content !important;
     padding: 0.5rem 1.1rem !important;
   }
