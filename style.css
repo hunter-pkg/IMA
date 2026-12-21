@@ -11,7 +11,7 @@ nav{max-width:var(--mx);margin:0 auto;padding:12px 20px;display:flex;align-items
 .nav-cta{padding:8px 15px;border-radius:999px;background:var(--gn);color:#06130b!important;font-weight:700!important;font-size:.88rem;box-shadow:0 0 24px rgba(255,59,107,.35)}
 main{max-width:var(--mx);margin:0 auto;padding:0 20px 68px}
 .hero{text-align:center;padding:64px 0 36px}
-.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:rgba(255,59,107,.12);border:1px solid rgba(255,59,107,.32);color:#86efac;font-size:.84rem;font-weight:600;margin-bottom:20px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:rgba(255,59,107,.12);border:1px solid rgba(255,59,107,.32);color:#ffb3c6;font-size:.84rem;font-weight:600;margin-bottom:20px}
 .pill-live{width:8px;height:8px;border-radius:50%;background:var(--gn);box-shadow:0 0 10px var(--gn)}
 h1{font-size:clamp(2.2rem,6vw,3.7rem);line-height:1.08;letter-spacing:-.035em;margin:0 auto 16px;max-width:16ch}
 .grad{background:linear-gradient(120deg,#9b2fff,#ff3b6b 50%,#ff8c1a);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -47,11 +47,11 @@ table{width:100%;border-collapse:collapse;font-size:.93rem}
 th,td{padding:12px 15px;text-align:left;border-bottom:1px solid rgba(255,255,255,.06)}
 tr:last-child td{border-bottom:none}
 th{background:rgba(255,255,255,.04);color:#cbd5e1;font-weight:700;font-size:.82rem;text-transform:uppercase;letter-spacing:.05em}
-.badge-yes{display:inline-block;padding:3px 10px;border-radius:999px;background:rgba(255,59,107,.16);color:#86efac;font-weight:700;font-size:.82rem}
+.badge-yes{display:inline-block;padding:3px 10px;border-radius:999px;background:rgba(255,59,107,.16);color:#ffb3c6;font-weight:700;font-size:.82rem}
 .badge-no{color:#64748b}
 .steps{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 .step{display:flex;gap:14px;background:var(--sf);border:1px solid var(--bd);border-radius:var(--rd);padding:18px}
-.step-num{flex:0 0 34px;height:34px;border-radius:50%;background:rgba(255,59,107,.16);border:1px solid rgba(255,59,107,.4);color:#86efac;display:flex;align-items:center;justify-content:center;font-weight:800}
+.step-num{flex:0 0 34px;height:34px;border-radius:50%;background:rgba(255,59,107,.16);border:1px solid rgba(255,59,107,.4);color:#ffb3c6;display:flex;align-items:center;justify-content:center;font-weight:800}
 .step h3{margin:0 0 4px;font-size:.98rem}.step p{margin:0;font-size:.9rem;color:var(--mt)}
 .car-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
 .car-search{flex:1 1 240px;max-width:360px;padding:11px 15px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid var(--bd);color:var(--tx);font-size:.94rem;outline:none}
@@ -73,3 +73,18 @@ footer{border-top:1px solid var(--bd);margin-top:54px;padding:28px 20px 44px;tex
 .badge-aa{display:inline-block;padding:3px 10px;border-radius:999px;background:rgba(56,189,248,.14);color:#7dd3fc;font-weight:700;font-size:.82rem}.car-meta{font-size:.86rem;color:var(--mt);margin:0 0 10px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}.car-more-wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:14px}.car-empty{text-align:center;color:var(--mt);padding:20px 14px!important}@media(max-width:600px){.badge-aa{padding:3px 6px;font-size:.68rem;line-height:1.25;border-radius:10px;text-align:center}}
 
 .btn-primary{background:linear-gradient(90deg,#9b2fff,#ff3b6b,#ff8c1a)!important;color:#fff!important;box-shadow:0 8px 24px rgba(255,59,107,.35)!important}
+
+/* IMA mobile UI polish */
+.badge, .hero-badge, #hero-badge {
+  color: #ffd6e0 !important;
+  white-space: nowrap;
+  font-size: 0.82rem !important;
+  padding: 0.45rem 0.95rem !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.45rem !important;
+}
+nav a.btn, header a.btn, .nav-cta {
+  color: #ffffff !important;
+  background: linear-gradient(90deg, #9b2fff, #ff3b6b, #ff8c1a) !important;
+}
