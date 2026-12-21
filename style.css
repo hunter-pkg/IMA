@@ -75,20 +75,22 @@ footer{border-top:1px solid var(--bd);margin-top:54px;padding:28px 20px 44px;tex
 .btn-primary{background:linear-gradient(90deg,#9b2fff,#ff3b6b,#ff8c1a)!important;color:#fff!important;box-shadow:0 8px 24px rgba(255,59,107,.35)!important}
 
 /* IMA mobile UI polish */
-.badge, .hero-badge {
+.ima-hero-pill,
+*:has(> #hero-badge) {
   color: #ffd6e0 !important;
   background: rgba(255, 59, 107, 0.08) !important;
-  border: 1px solid rgba(255, 59, 107, 0.3) !important;
+  border: 1px solid rgba(255, 59, 107, 0.35) !important;
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
   gap: 0.45rem !important;
   width: 100% !important;
   max-width: 100% !important;
+  min-width: 0 !important;
   box-sizing: border-box !important;
   margin: 0 auto 1.4rem auto !important;
-  padding: 0.55rem 0.75rem !important;
-  font-size: clamp(0.62rem, 2.75vw, 0.82rem) !important;
+  padding: 0.55rem 0.7rem !important;
+  font-size: clamp(0.60rem, 2.8vw, 0.84rem) !important;
   font-weight: 500 !important;
   line-height: 1.2 !important;
   white-space: nowrap !important;
@@ -103,14 +105,15 @@ footer{border-top:1px solid var(--bd);margin-top:54px;padding:28px 20px 44px;tex
   padding: 0 !important;
   border: none !important;
   background: transparent !important;
-  color: inherit !important;
-  font-size: inherit !important;
-  font-weight: inherit !important;
-  line-height: inherit !important;
+  color: #ffd6e0 !important;
+  font-size: clamp(0.60rem, 2.8vw, 0.84rem) !important;
+  font-weight: 500 !important;
+  line-height: 1.2 !important;
   white-space: nowrap !important;
 }
 
-.badge .dot, .hero-badge .dot {
+.ima-hero-pill .dot,
+*:has(> #hero-badge) .dot {
   display: inline-block !important;
   width: 7px !important;
   height: 7px !important;
@@ -132,10 +135,14 @@ footer{border-top:1px solid var(--bd);margin-top:54px;padding:28px 20px 44px;tex
 }
 
 @media (min-width: 640px) {
-  .badge, .hero-badge {
+  .ima-hero-pill,
+  *:has(> #hero-badge) {
     display: inline-flex !important;
     width: fit-content !important;
     padding: 0.5rem 1.15rem !important;
+    font-size: 0.85rem !important;
+  }
+  #hero-badge {
     font-size: 0.85rem !important;
   }
 }
