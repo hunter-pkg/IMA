@@ -75,48 +75,49 @@ footer{border-top:1px solid var(--bd);margin-top:54px;padding:28px 20px 44px;tex
 .btn-primary{background:linear-gradient(90deg,#9b2fff,#ff3b6b,#ff8c1a)!important;color:#fff!important;box-shadow:0 8px 24px rgba(255,59,107,.35)!important}
 
 /* IMA mobile UI polish */
-.badge, .hero-badge {
+.badge, .hero-badge, #hero-badge {
   color: #ffd6e0 !important;
+  background: rgba(255, 59, 107, 0.08) !important;
+  border: 1px solid rgba(255, 59, 107, 0.25) !important;
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
-  gap: 0.4rem !important;
+  gap: 0.45rem !important;
   width: 100% !important;
   max-width: 100% !important;
-  min-width: 0 !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
   box-sizing: border-box !important;
-  padding: 0.48rem 0.6rem !important;
-  font-size: clamp(0.62rem, 2.65vw, 0.88rem) !important;
+  margin: 0 auto 1.5rem auto !important;
+  padding: 0.42rem 0.65rem !important;
+  font-size: clamp(0.58rem, 2.45vw, 0.74rem) !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.01em !important;
   line-height: 1.2 !important;
   white-space: nowrap !important;
   border-radius: 999px !important;
   overflow: hidden !important;
-}
-#hero-badge {
-  padding: 0 !important;
-  margin: 0 !important;
-  border: none !important;
-  background: transparent !important;
-  color: inherit !important;
-  font-size: inherit !important;
-  line-height: inherit !important;
-  white-space: nowrap !important;
-  min-width: 0 !important;
-  overflow: hidden !important;
   text-overflow: ellipsis !important;
 }
-.badge .dot, .hero-badge .dot {
+
+#hero-badge .dot, .badge .dot, .hero-badge .dot {
+  display: inline-block !important;
+  width: 6px !important;
+  height: 6px !important;
+  background-color: #ff3b6b !important;
+  border-radius: 50% !important;
+  box-shadow: 0 0 6px #ff3b6b, 0 0 10px #ff3b6b !important;
   flex-shrink: 0 !important;
+  margin: 0 !important;
 }
+
 @media (min-width: 640px) {
-  .badge, .hero-badge {
+  .badge, .hero-badge, #hero-badge {
     display: inline-flex !important;
     width: fit-content !important;
-    padding: 0.5rem 1.1rem !important;
+    padding: 0.48rem 1.1rem !important;
+    font-size: 0.82rem !important;
   }
 }
+
 nav a.btn, header a.btn, .nav-cta {
   color: #ffffff !important;
   background: linear-gradient(90deg, #9b2fff, #ff3b6b, #ff8c1a) !important;
