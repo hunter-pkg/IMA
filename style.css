@@ -80,15 +80,16 @@ footer{border-top:1px solid var(--bd);margin-top:54px;padding:28px 20px 44px;tex
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  gap: 0.35rem !important;
+  gap: 0.45rem !important;
   width: fit-content !important;
-  max-width: 94vw !important;
+  max-width: 100% !important;
   box-sizing: border-box !important;
-  padding: 0.36rem 0.7rem !important;
-  font-size: clamp(0.54rem, 2.3vw, 0.84rem) !important;
+  padding: 0.48rem 0.9rem !important;
+  font-size: clamp(0.68rem, 3.05vw, 0.92rem) !important;
   line-height: 1.2 !important;
   white-space: nowrap !important;
   border-radius: 999px !important;
+  overflow: hidden !important;
 }
 .badge .dot, .hero-badge .dot, #hero-badge .dot,
 .badge span:first-child, .hero-badge span:first-child {
