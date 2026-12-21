@@ -268,7 +268,6 @@
       const lat=rs.find(r=>!r.draft&&!r.prerelease)||rs[0],ver=lat.tag_name||'Latest';
       let dl=0;rs.forEach(rel=>(rel.assets||[]).forEach(a=>dl+=(a.download_count||0)));
       document.getElementById('stat-ver').textContent=ver;
-      document.getElementById('hero-badge').textContent=ver+' Live \u2022 Open Source Music Player for Android & Android Auto';
       if(dl>0)document.getElementById('stat-dl').textContent=dl.toLocaleString()+'+';
     }).catch(()=>{});
   </script>
