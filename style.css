@@ -151,3 +151,45 @@ nav a.btn, header a.btn, .nav-cta {
   color: #ffffff !important;
   background: linear-gradient(90deg, #9b2fff, #ff3b6b, #ff8c1a) !important;
 }
+
+/* IMA Morphe button & scroll cue */
+.btn-morphe {
+  background: linear-gradient(135deg, #1DB954, #148a3d) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(29, 185, 84, 0.45) !important;
+  box-shadow: 0 6px 20px rgba(29, 185, 84, 0.25) !important;
+}
+.btn-morphe:hover {
+  filter: brightness(1.08);
+}
+
+#scroll-cue {
+  position: fixed;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  z-index: 90;
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.85);
+  background: rgba(18, 18, 24, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  cursor: pointer;
+  animation: imaScrollBounce 1.8s ease-in-out infinite;
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+#scroll-cue.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+  animation: none;
+}
+@keyframes imaScrollBounce {
+  0%, 100% { transform: translate(-50%, 0); }
+  50% { transform: translate(-50%, 6px); }
+}
