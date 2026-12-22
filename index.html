@@ -209,7 +209,18 @@
     </section>
   </main>
   <div class="lightbox" id="lightbox" aria-hidden="true"><img id="lightbox-img" src="" alt="Expanded preview"></div>
-  <footer>
+  
+<section id="gemini-voice-tip" style="max-width:680px;margin:2rem auto;padding:1.15rem 1.25rem;border-radius:16px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);text-align:left;font-size:0.92rem;line-height:1.55;color:#d1d5db;">
+  <div style="font-weight:700;color:#ffffff;margin-bottom:0.5rem;font-size:1rem;">Gemini Voice Setup</div>
+  <div>1. Open <strong>Gemini</strong>, tap your <strong>Profile picture</strong>, go to <strong>Connected Apps</strong>, and turn on <strong>Spotify</strong>.</div>
+  <div style="margin-top:0.35rem;">2. Optional: In <strong>Instructions for Gemini</strong>, paste this so you do not need to say "on Spotify" every time:</div>
+  <div style="margin-top:0.65rem;padding:0.75rem 0.9rem;border-radius:12px;background:rgba(0,0,0,0.45);border:1px solid rgba(255,255,255,0.12);display:flex;align-items:flex-start;justify-content:space-between;gap:0.75rem;">
+    <code id="gemini-voice-cmd" style="font-family:monospace;font-size:0.84rem;color:#f3f4f6;white-space:normal;word-break:break-word;">Whenever I ask to 'play' or 'search' for a song, artist, or music, always invoke the @Spotify extension to play it directly in the Spotify app. Never reply with only text.</code>
+    <button type="button" onclick="navigator.clipboard.writeText(document.getElementById('gemini-voice-cmd').innerText).then(()=>{this.textContent='Copied';setTimeout(()=>this.textContent='Copy',1800);})" style="flex-shrink:0;padding:0.4rem 0.75rem;border-radius:8px;border:1px solid rgba(255,255,255,0.2);background:rgba(255,255,255,0.1);color:#ffffff;font-size:0.8rem;font-weight:600;cursor:pointer;">Copy</button>
+  </div>
+</section>
+
+<footer>
     <div class="foot-links">
       <a href="https://github.com/hunter-pkg/Revera-AA">GitHub Repository</a>
       <a href="https://github.com/hunter-pkg/Revera-AA/releases/latest">Latest Release</a>
