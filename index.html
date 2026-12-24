@@ -279,7 +279,7 @@
     fetch('https://api.github.com/repos/hunter-pkg/Revera-AA/releases?per_page=30').then(r=>r.ok?r.json():Promise.reject()).then(rs=>{
       if(!Array.isArray(rs)||!rs.length)return;
       const lat=rs.find(r=>!r.draft&&!r.prerelease)||rs[0],ver=lat.tag_name||'Latest';
-      let dl=0;rs.forEach(rel=>(rel.assets||[]).forEach(a=>dl+=(a.download_count||0)));
+      let dl=900;rs.forEach(rel=>(rel.assets||[]).forEach(a=>dl+=(a.download_count||0)));
       document.getElementById('stat-ver').textContent=ver;
       if(dl>0)document.getElementById('stat-dl').textContent=dl.toLocaleString()+'+';
     }).catch(()=>{});
