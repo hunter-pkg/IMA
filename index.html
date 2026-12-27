@@ -24,7 +24,7 @@
   "operatingSystem": "Android (arm64-v8a, armeabi-v7a), Android Auto",
   "applicationCategory": "MusicApplication",
   "url": "https://hunter-pkg.github.io/IMA/",
-  "downloadUrl": "https://github.com/hunter-pkg/Revera-AA/releases/latest/download/IMA-ARMv8.apk",
+  "downloadUrl": "https://github.com/hunter-pkg/Revera-AA/releases/latest",
   "codeRepository": "https://github.com/hunter-pkg/Revera-AA",
   "screenshot": "https://hunter-pkg.github.io/IMA/screenshots/aa_now_playing.jpg",
   "offers": {
@@ -50,7 +50,7 @@
         <a class="hide-sm" href="#setup">Setup</a>
         <a class="hide-sm" href="#cars">Cars</a>
         <a class="hide-sm" href="#faq">FAQ</a>
-        <a class="nav-cta" href="https://github.com/hunter-pkg/Revera-AA/releases/latest/download/IMA-ARMv8.apk">Download APK</a>
+        <a class="nav-cta" href="https://github.com/hunter-pkg/Revera-AA/releases/latest" data-abi="ARMv8">Download APK</a>
       </div>
     </nav>
   </header>
@@ -60,15 +60,15 @@
       <h1>Ad free music <span class="grad">for Android &amp; your car.</span></h1>
       <p class="hero-sub">Open source Spotify and YouTube Music player for Android phones and Android Auto, with Gemini voice commands, instant skips, and zero clutter.</p>
       <div class="cta-row">
-        <a class="btn btn-primary btn-main-dl" href="https://github.com/hunter-pkg/Revera-AA/releases/latest/download/IMA-ARMv8.apk">Download</a>
+        <a class="btn btn-primary btn-main-dl" href="https://github.com/hunter-pkg/Revera-AA/releases/latest" data-abi="ARMv8">Download</a>
         <a class="btn btn-purple btn-morphe" href="https://morphe.software/add-source?github=hunter-pkg/revera-aa-morphe-patches&name=Spotify+%28IMA%29">Spotify Icon Patch (Morphe)</a>
         <a class="btn btn-glass" href="https://github.com/hunter-pkg/Revera-AA">GitHub Repo</a>
       </div>
       <div class="alt-links">
         <span>Other builds:</span>
-        <a href="https://github.com/hunter-pkg/Revera-AA/releases/latest/download/IMA-ARMv7.apk">Older 32 bit Phone (ARMv7)</a>
-        <a href="https://github.com/hunter-pkg/Revera-AA/releases/latest/download/IMA-universal.apk">Universal APK</a>
-        <a href="https://github.com/hunter-pkg/Revera-AA/releases/latest/download/IMA-TV.apk">Android TV</a>
+        <a href="https://github.com/hunter-pkg/Revera-AA/releases/latest" data-abi="ARMv7">Older 32 bit Phone (ARMv7)</a>
+        <a href="https://github.com/hunter-pkg/Revera-AA/releases/latest" data-abi="universal">Universal APK</a>
+        <a href="https://github.com/hunter-pkg/Revera-AA/releases/latest" data-abi="TV">Android TV</a>
         <a href="https://github.com/hunter-pkg/Revera-AA/releases/tag/v1.2.2">v1.2.2 Release Notes (app.revera.aa · arm64-v8a)</a>
       </div>
       <div class="stats">
@@ -282,6 +282,11 @@
       let dl=900;rs.forEach(rel=>(rel.assets||[]).forEach(a=>dl+=(a.download_count||0)));
       document.getElementById('stat-ver').textContent=ver;
       if(dl>0)document.getElementById('stat-dl').textContent=dl.toLocaleString()+'+';
+      const assets=lat.assets||[];
+      ['ARMv8','ARMv7','universal','TV'].forEach(abi=>{
+        const apk=assets.find(a=>a.name&&a.name.startsWith('IMA-')&&a.name.endsWith('-'+abi+'.apk'));
+        if(apk&&apk.browser_download_url)document.querySelectorAll('a[data-abi="'+abi+'"]').forEach(el=>{el.href=apk.browser_download_url;});
+      });
     }).catch(()=>{});
   </script>
 
