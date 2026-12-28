@@ -17,28 +17,48 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "IMA Music",
-  "alternateName": "app.revera.aa",
-  "softwareVersion": "1.3.0",
-  "releaseNotes": "https://github.com/hunter-pkg/Revera-AA/releases/tag/v1.3.0",
-  "operatingSystem": "Android (arm64-v8a, armeabi-v7a), Android Auto",
-  "applicationCategory": "MusicApplication",
-  "url": "https://hunter-pkg.github.io/IMA/",
-  "downloadUrl": "https://github.com/hunter-pkg/Revera-AA/releases/latest",
-  "codeRepository": "https://github.com/hunter-pkg/Revera-AA",
-  "screenshot": "https://hunter-pkg.github.io/IMA/screenshots/aa_now_playing.jpg",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "description": "Open source ad free Spotify and YouTube Music player for Android and Android Auto with full Gemini voice support."
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "IMA Music",
+      "alternateName": ["IMA", "IMA Music Player", "Revera AA"],
+      "url": "https://hunter-pkg.github.io/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "IMA Music",
+      "alternateName": ["IMA", "Revera AA", "app.revera.aa"],
+      "softwareVersion": "1.3.0",
+      "releaseNotes": "https://github.com/hunter-pkg/Revera-AA/releases/tag/v1.3.0",
+      "operatingSystem": "Android (arm64-v8a, armeabi-v7a), Android Auto",
+      "applicationCategory": "MusicApplication",
+      "url": "https://hunter-pkg.github.io/IMA/",
+      "downloadUrl": "https://github.com/hunter-pkg/Revera-AA/releases/latest",
+      "codeRepository": "https://github.com/hunter-pkg/Revera-AA",
+      "sameAs": [
+        "https://github.com/hunter-pkg/Revera-AA",
+        "https://github.com/hunter-pkg/IMA",
+        "https://github.com/hunter-pkg/ima-flow"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "hunter-pkg",
+        "url": "https://github.com/hunter-pkg"
+      },
+      "screenshot": "https://hunter-pkg.github.io/IMA/screenshots/aa_now_playing.jpg",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Official open source, ad free Spotify and YouTube Music player for Android and Android Auto by hunter-pkg, with Gemini voice support."
+    }
+  ]
 }
   </script>
   <link rel="stylesheet" href="style.css?v=15">
-  <link rel="icon" type="image/png" href="brand/ima-logo-512.png">
-  <link rel="apple-touch-icon" href="brand/ima-logo-512.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://hunter-pkg.github.io/IMA/brand/ima-logo-512.png">
+  <link rel="apple-touch-icon" href="https://hunter-pkg.github.io/IMA/brand/ima-logo-512.png">
 </head>
 <body>
   <div class="ambient" aria-hidden="true"></div>
@@ -59,7 +79,7 @@
     <section class="hero">
       <div class="pill"><span class="pill-live"></span><span id="hero-badge">Open Source Music Player for Android &amp; Android Auto</span></div>
       <h1>Ad free music <span class="grad">for Android &amp; your car.</span></h1>
-      <p class="hero-sub">Open source Spotify and YouTube Music player for Android phones and Android Auto, with Gemini voice commands, instant skips, and zero clutter.</p>
+      <p class="hero-sub">IMA Music (officially maintained at github.com/hunter-pkg/Revera-AA) is an open source Spotify and YouTube Music player for Android phones and Android Auto, with Gemini voice commands, instant skips, and zero clutter.</p>
       <div class="cta-row">
         <a class="btn btn-primary btn-main-dl" href="https://github.com/hunter-pkg/Revera-AA/releases/latest" data-abi="ARMv8">Download</a>
         <a class="btn btn-purple btn-morphe" href="https://morphe.software/add-source?github=hunter-pkg/revera-aa-morphe-patches&name=Spotify+%28IMA%29">Spotify Icon Patch (Morphe)</a>
@@ -70,10 +90,10 @@
         <a href="https://github.com/hunter-pkg/Revera-AA/releases/latest" data-abi="ARMv7">Older 32 bit Phone (ARMv7)</a>
         <a href="https://github.com/hunter-pkg/Revera-AA/releases/latest" data-abi="universal">Universal APK</a>
         <a href="https://github.com/hunter-pkg/Revera-AA/releases/latest" data-abi="TV">Android TV</a>
-        <a href="https://github.com/hunter-pkg/Revera-AA/releases/tag/v1.2.2">v1.2.2 Release Notes (app.revera.aa · arm64-v8a)</a>
+        <a href="https://github.com/hunter-pkg/Revera-AA/releases/tag/v1.3.0">v1.3.0 Release Notes (app.revera.aa · arm64-v8a)</a>
       </div>
       <div class="stats">
-        <div class="stat"><div class="stat-val" id="stat-ver">v1.2.2</div><div class="stat-label">Signed Release</div></div>
+        <div class="stat"><div class="stat-val" id="stat-ver">v1.3.0</div><div class="stat-label">Signed Release</div></div>
         <div class="stat"><div class="stat-val" id="stat-dl">Open Source</div><div class="stat-label">GitHub Downloads</div></div>
         <div class="stat"><div class="stat-val">100%</div><div class="stat-label">Ad Free &amp; Popup Free</div></div>
         <div class="stat"><div class="stat-val">GPL 3.0</div><div class="stat-label">Public Source Code</div></div>
